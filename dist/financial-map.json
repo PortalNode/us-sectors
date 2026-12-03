@@ -219,16 +219,16 @@
    "period": "2026-12-03",
    "dateKind": "checked"
   },
-  "MRVL": {
-   "symbol": "MRVL",
-   "reported": 1.621,
+  "ACN": {
+   "symbol": "ACN",
+   "reported": 13.66,
    "book": null,
    "period": "2026-12-03",
    "dateKind": "checked"
   },
-  "ACN": {
-   "symbol": "ACN",
-   "reported": 13.66,
+  "MRVL": {
+   "symbol": "MRVL",
+   "reported": 1.621,
    "book": null,
    "period": "2026-12-03",
    "dateKind": "checked"
@@ -835,16 +835,16 @@
    "period": "2026-12-03",
    "dateKind": "checked"
   },
-  "PNC": {
-   "symbol": "PNC",
-   "reported": 18.803,
+  "AMT": {
+   "symbol": "AMT",
+   "reported": 7.106,
    "book": null,
    "period": "2026-12-03",
    "dateKind": "checked"
   },
-  "AMT": {
-   "symbol": "AMT",
-   "reported": 7.106,
+  "PNC": {
+   "symbol": "PNC",
+   "reported": 18.803,
    "book": null,
    "period": "2026-12-03",
    "dateKind": "checked"
@@ -912,16 +912,16 @@
    "period": "2026-12-03",
    "dateKind": "checked"
   },
-  "AMGN": {
-   "symbol": "AMGN",
-   "reported": 17.382,
+  "TMO": {
+   "symbol": "TMO",
+   "reported": 18.992,
    "book": null,
    "period": "2026-12-03",
    "dateKind": "checked"
   },
-  "TMO": {
-   "symbol": "TMO",
-   "reported": 18.992,
+  "AMGN": {
+   "symbol": "AMGN",
+   "reported": 17.382,
    "book": null,
    "period": "2026-12-03",
    "dateKind": "checked"
@@ -1045,6 +1045,13 @@
    "period": "2026-12-03",
    "dateKind": "checked"
   },
+  "DE": {
+   "symbol": "DE",
+   "reported": 18.001,
+   "book": null,
+   "period": "2026-12-03",
+   "dateKind": "checked"
+  },
   "UNP": {
    "symbol": "UNP",
    "reported": 12.843,
@@ -1055,13 +1062,6 @@
   "SHOP": {
    "symbol": "SHOP",
    "reported": 1.609,
-   "book": null,
-   "period": "2026-12-03",
-   "dateKind": "checked"
-  },
-  "DE": {
-   "symbol": "DE",
-   "reported": 18.001,
    "book": null,
    "period": "2026-12-03",
    "dateKind": "checked"
@@ -1199,16 +1199,16 @@
    "period": "2026-12-03",
    "dateKind": "checked"
   },
-  "DASH": {
-   "symbol": "DASH",
-   "reported": 2.448,
+  "NSC": {
+   "symbol": "NSC",
+   "reported": 11.94,
    "book": null,
    "period": "2026-12-03",
    "dateKind": "checked"
   },
-  "NSC": {
-   "symbol": "NSC",
-   "reported": 11.94,
+  "DASH": {
+   "symbol": "DASH",
+   "reported": 2.448,
    "book": null,
    "period": "2026-12-03",
    "dateKind": "checked"
