@@ -16,8 +16,8 @@
    "period": "2026-12-04",
    "dateKind": "checked"
   },
-  "GOOG": {
-   "symbol": "GOOG",
+  "GOOGL": {
+   "symbol": "GOOGL",
    "reported": 19.387,
    "book": null,
    "period": "2026-12-04",
@@ -604,9 +604,9 @@
    "period": "2026-12-04",
    "dateKind": "checked"
   },
-  "BRK.A": {
-   "symbol": "BRK.A",
-   "reported": 53747.055,
+  "BRK.B": {
+   "symbol": "BRK.B",
+   "reported": 35.831,
    "book": null,
    "period": "2026-12-04",
    "dateKind": "checked"
@@ -648,7 +648,7 @@
   },
   "RY": {
    "symbol": "RY",
-   "reported": 11.333,
+   "reported": 11.6,
    "book": null,
    "period": "2026-12-04",
    "dateKind": "checked"
@@ -683,7 +683,7 @@
   },
   "TD": {
    "symbol": "TD",
-   "reported": 6.665,
+   "reported": 7.132,
    "book": null,
    "period": "2026-12-04",
    "dateKind": "checked"
