@@ -261,16 +261,16 @@
    "period": "2026-12-17",
    "dateKind": "checked"
   },
-  "CRM": {
-   "symbol": "CRM",
-   "reported": 11.307,
+  "ACN": {
+   "symbol": "ACN",
+   "reported": 13.66,
    "book": null,
    "period": "2026-12-17",
    "dateKind": "checked"
   },
-  "ACN": {
-   "symbol": "ACN",
-   "reported": 13.66,
+  "CRM": {
+   "symbol": "CRM",
+   "reported": 11.307,
    "book": null,
    "period": "2026-12-17",
    "dateKind": "checked"
@@ -1241,16 +1241,16 @@
    "period": "2026-12-17",
    "dateKind": "checked"
   },
-  "NSC": {
-   "symbol": "NSC",
-   "reported": 11.94,
+  "CNI": {
+   "symbol": "CNI",
+   "reported": 5.594,
    "book": null,
    "period": "2026-12-17",
    "dateKind": "checked"
   },
-  "CNI": {
-   "symbol": "CNI",
-   "reported": 5.594,
+  "NSC": {
+   "symbol": "NSC",
+   "reported": 11.94,
    "book": null,
    "period": "2026-12-17",
    "dateKind": "checked"
