@@ -9,8 +9,8 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "GOOG": {
-   "symbol": "GOOG",
+  "GOOGL": {
+   "symbol": "GOOGL",
    "reported": 19.387,
    "book": null,
    "period": "2026-12-18",
@@ -37,16 +37,16 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "AVGO": {
-   "symbol": "AVGO",
-   "reported": 9.547,
+  "ANT": {
+   "symbol": "ANT",
+   "reported": -9.145,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "ANT": {
-   "symbol": "ANT",
-   "reported": -9.145,
+  "AVGO": {
+   "symbol": "AVGO",
+   "reported": 9.547,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -60,7 +60,7 @@
   },
   "MU": {
    "symbol": "MU",
-   "reported": 75.302,
+   "reported": 112.277,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -121,13 +121,6 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "TXN": {
-   "symbol": "TXN",
-   "reported": 7.761,
-   "book": null,
-   "period": "2026-12-18",
-   "dateKind": "checked"
-  },
   "RTX": {
    "symbol": "RTX",
    "reported": 6.227,
@@ -135,9 +128,9 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "IBM": {
-   "symbol": "IBM",
-   "reported": 11.895,
+  "TXN": {
+   "symbol": "TXN",
+   "reported": 7.761,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -145,6 +138,13 @@
   "CRWD": {
    "symbol": "CRWD",
    "reported": 0.095,
+   "book": null,
+   "period": "2026-12-18",
+   "dateKind": "checked"
+  },
+  "IBM": {
+   "symbol": "IBM",
+   "reported": 11.895,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -205,9 +205,9 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "MRVL": {
-   "symbol": "MRVL",
-   "reported": 1.621,
+  "APP": {
+   "symbol": "APP",
+   "reported": 14.917,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -219,30 +219,9 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "APP": {
-   "symbol": "APP",
-   "reported": 14.917,
-   "book": null,
-   "period": "2026-12-18",
-   "dateKind": "checked"
-  },
-  "STX": {
-   "symbol": "STX",
-   "reported": 19.605,
-   "book": null,
-   "period": "2026-12-18",
-   "dateKind": "checked"
-  },
-  "WDC": {
-   "symbol": "WDC",
-   "reported": 28.482,
-   "book": null,
-   "period": "2026-12-18",
-   "dateKind": "checked"
-  },
-  "LMT": {
-   "symbol": "LMT",
-   "reported": 28.273,
+  "MRVL": {
+   "symbol": "MRVL",
+   "reported": 1.621,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -254,16 +233,30 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "NET": {
-   "symbol": "NET",
-   "reported": -0.674,
+  "STX": {
+   "symbol": "STX",
+   "reported": 19.605,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "CRM": {
-   "symbol": "CRM",
-   "reported": 11.307,
+  "LMT": {
+   "symbol": "LMT",
+   "reported": 28.273,
+   "book": null,
+   "period": "2026-12-18",
+   "dateKind": "checked"
+  },
+  "WDC": {
+   "symbol": "WDC",
+   "reported": 28.482,
+   "book": null,
+   "period": "2026-12-18",
+   "dateKind": "checked"
+  },
+  "NET": {
+   "symbol": "NET",
+   "reported": -0.674,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -275,8 +268,8 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "ADP": {
-   "symbol": "ADP",
+  "CRM": {
+   "symbol": "CRM",
    "reported": 11.307,
    "book": null,
    "period": "2026-12-18",
@@ -289,16 +282,16 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "SPOT": {
-   "symbol": "SPOT",
-   "reported": 16.717,
+  "ADP": {
+   "symbol": "ADP",
+   "reported": 11.307,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "SNDK": {
-   "symbol": "SNDK",
-   "reported": 16.542,
+  "SPOT": {
+   "symbol": "SPOT",
+   "reported": 16.717,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -310,6 +303,13 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
+  "SNDK": {
+   "symbol": "SNDK",
+   "reported": 16.542,
+   "book": null,
+   "period": "2026-12-18",
+   "dateKind": "checked"
+  },
   "GD": {
    "symbol": "GD",
    "reported": 17.241,
@@ -317,16 +317,16 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "GLW": {
-   "symbol": "GLW",
-   "reported": 2.5,
+  "HWM": {
+   "symbol": "HWM",
+   "reported": 5.131,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "HWM": {
-   "symbol": "HWM",
-   "reported": 5.131,
+  "GLW": {
+   "symbol": "GLW",
+   "reported": 2.5,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -345,16 +345,16 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "CDNS": {
-   "symbol": "CDNS",
-   "reported": 5.065,
+  "EMR": {
+   "symbol": "EMR",
+   "reported": 4.799,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "EMR": {
-   "symbol": "EMR",
-   "reported": 4.799,
+  "CDNS": {
+   "symbol": "CDNS",
+   "reported": 5.065,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -366,16 +366,16 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "ADBE": {
-   "symbol": "ADBE",
-   "reported": 18.311,
+  "NOC": {
+   "symbol": "NOC",
+   "reported": 31.816,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "NOC": {
-   "symbol": "NOC",
-   "reported": 31.816,
+  "ADBE": {
+   "symbol": "ADBE",
+   "reported": 18.311,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -394,16 +394,16 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "DDOG": {
-   "symbol": "DDOG",
-   "reported": 0.737,
+  "INTU": {
+   "symbol": "INTU",
+   "reported": 17.532,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "INTU": {
-   "symbol": "INTU",
-   "reported": 17.532,
+  "DDOG": {
+   "symbol": "DDOG",
+   "reported": 0.737,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -436,16 +436,16 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "KO": {
-   "symbol": "KO",
-   "reported": 3.4,
+  "PG": {
+   "symbol": "PG",
+   "reported": 6.757,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "PG": {
-   "symbol": "PG",
-   "reported": 6.757,
+  "KO": {
+   "symbol": "KO",
+   "reported": 3.4,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -499,16 +499,16 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "LOW": {
-   "symbol": "LOW",
-   "reported": 11.941,
+  "MCK": {
+   "symbol": "MCK",
+   "reported": 39.048,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "MCK": {
-   "symbol": "MCK",
-   "reported": 39.048,
+  "LOW": {
+   "symbol": "LOW",
+   "reported": 11.941,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -555,13 +555,6 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "MNST": {
-   "symbol": "MNST",
-   "reported": 1.11,
-   "book": null,
-   "period": "2026-12-18",
-   "dateKind": "checked"
-  },
   "CVNA": {
    "symbol": "CVNA",
    "reported": 2.392,
@@ -569,9 +562,9 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "RACE": {
-   "symbol": "RACE",
-   "reported": 10.8,
+  "MNST": {
+   "symbol": "MNST",
+   "reported": 1.11,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -579,6 +572,13 @@
   "RCL": {
    "symbol": "RCL",
    "reported": 16.948,
+   "book": null,
+   "period": "2026-12-18",
+   "dateKind": "checked"
+  },
+  "RACE": {
+   "symbol": "RACE",
+   "reported": 10.8,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -597,16 +597,16 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "CL": {
-   "symbol": "CL",
-   "reported": 2.568,
+  "TGT": {
+   "symbol": "TGT",
+   "reported": 10.828,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "TGT": {
-   "symbol": "TGT",
-   "reported": 10.828,
+  "CL": {
+   "symbol": "CL",
+   "reported": 2.568,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -625,9 +625,9 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "BRK.A": {
-   "symbol": "BRK.A",
-   "reported": 53747.055,
+  "BRK.B": {
+   "symbol": "BRK.B",
+   "reported": 35.831,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -751,16 +751,16 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "UBS": {
-   "symbol": "UBS",
-   "reported": 3.008,
+  "PGR": {
+   "symbol": "PGR",
+   "reported": 19.903,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "PGR": {
-   "symbol": "PGR",
-   "reported": 19.903,
+  "UBS": {
+   "symbol": "UBS",
+   "reported": 3.008,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -877,16 +877,16 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "SPG": {
-   "symbol": "SPG",
-   "reported": 5.363,
+  "AJG": {
+   "symbol": "AJG",
+   "reported": 6.617,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "AJG": {
-   "symbol": "AJG",
-   "reported": 6.617,
+  "SPG": {
+   "symbol": "SPG",
+   "reported": 5.363,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -996,16 +996,16 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "SYK": {
-   "symbol": "SYK",
-   "reported": 9.463,
+  "BMY": {
+   "symbol": "BMY",
+   "reported": 4.53,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "BMY": {
-   "symbol": "BMY",
-   "reported": 4.53,
+  "SYK": {
+   "symbol": "SYK",
+   "reported": 9.463,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -1059,13 +1059,6 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "SHOP": {
-   "symbol": "SHOP",
-   "reported": 1.609,
-   "book": null,
-   "period": "2026-12-18",
-   "dateKind": "checked"
-  },
   "GEV": {
    "symbol": "GEV",
    "reported": 38.556,
@@ -1073,9 +1066,9 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "UNP": {
-   "symbol": "UNP",
-   "reported": 12.843,
+  "SHOP": {
+   "symbol": "SHOP",
+   "reported": 1.609,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -1083,6 +1076,13 @@
   "DE": {
    "symbol": "DE",
    "reported": 18.001,
+   "book": null,
+   "period": "2026-12-18",
+   "dateKind": "checked"
+  },
+  "UNP": {
+   "symbol": "UNP",
+   "reported": 12.843,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -1136,13 +1136,6 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "WM": {
-   "symbol": "WM",
-   "reported": 7.645,
-   "book": null,
-   "period": "2026-12-18",
-   "dateKind": "checked"
-  },
   "UPS": {
    "symbol": "UPS",
    "reported": 5.202,
@@ -1150,9 +1143,9 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "CTAS": {
-   "symbol": "CTAS",
-   "reported": 5.282,
+  "WM": {
+   "symbol": "WM",
+   "reported": 7.645,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -1160,6 +1153,13 @@
   "WMB": {
    "symbol": "WMB",
    "reported": 2.547,
+   "book": null,
+   "period": "2026-12-18",
+   "dateKind": "checked"
+  },
+  "CTAS": {
+   "symbol": "CTAS",
+   "reported": 5.282,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -1234,9 +1234,9 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "CNI": {
-   "symbol": "CNI",
-   "reported": 5.594,
+  "HON": {
+   "symbol": "HON",
+   "reported": 23.526,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
@@ -1248,9 +1248,9 @@
    "period": "2026-12-18",
    "dateKind": "checked"
   },
-  "FDX": {
-   "symbol": "FDX",
-   "reported": 18.667,
+  "CNI": {
+   "symbol": "CNI",
+   "reported": 5.594,
    "book": null,
    "period": "2026-12-18",
    "dateKind": "checked"
